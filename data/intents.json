@@ -1,0 +1,1003 @@
+{
+  "intents": [
+
+    {
+      "intent": "Feminism_Overview",
+      "patterns": [
+        "feminism",
+        "what is feminism",
+        "what does feminism mean",
+        "tell me about feminism",
+        "explain feminism",
+        "define feminism",
+        "is feminism anti men",
+        "why does feminism exist",
+        "what do feminists want",
+        "what is the goal of feminism"
+      ],
+      "responses": [
+        "Feminism is a social movement and sociological perspective that seeks to address gender-based inequality and power imbalances."
+      ]
+    },
+
+    {
+      "intent": "Liberal_Feminism",
+      "patterns": [
+        "liberal feminism",
+        "equal rights feminism",
+        "legal equality for women",
+        "gender equality laws",
+        "women's rights legislation",
+        "liberal feminist perspective"
+      ],
+      "responses": [
+        "Liberal feminism focuses on achieving gender equality through legal reform, policy change, and equal opportunities."
+      ]
+    },
+
+    {
+      "intent": "Radical_Feminism",
+      "patterns": [
+        "radical feminism",
+        "patriarchy is the root",
+        "root cause of women's oppression",
+        "gender oppression system",
+        "male dominance system",
+        "radical feminist view"
+      ],
+      "responses": [
+        "Radical feminism argues that patriarchy is a fundamental system of power embedded in social structures."
+      ]
+    },
+
+    {
+      "intent": "Marxist_Feminism",
+      "patterns": [
+        "marxist feminism",
+        "capitalism and women",
+        "women and labor",
+        "gender and class oppression",
+        "economic exploitation of women",
+        "marxist feminist theory"
+      ],
+      "responses": [
+        "Marxist feminism links women's oppression to capitalism and economic exploitation."
+      ]
+    },
+
+    {
+      "intent": "Intersectional_Feminism",
+      "patterns": [
+        "intersectional feminism",
+        "race and gender",
+        "class and gender",
+        "multiple oppressions",
+        "overlapping identities",
+        "intersectionality feminism",
+        "gender and race inequality"
+      ],
+      "responses": [
+        "Intersectional feminism examines how gender intersects with race, class, and other identities to shape inequality."
+      ]
+    },
+
+    {
+      "intent": "Patriarchy",
+      "patterns": [
+        "patriarchy",
+        "patriarchal society",
+        "male dominance",
+        "men hold power",
+        "male controlled society",
+        "men in leadership",
+        "patriarchal systems"
+      ],
+      "responses": [
+        "Patriarchy refers to a social system in which men hold primary power in political, economic, and cultural institutions."
+      ]
+    },
+
+    {
+      "intent": "Gender_Inequality",
+      "patterns": [
+        "gender inequality",
+        "sexism",
+        "unequal treatment of women",
+        "women are treated differently",
+        "gender discrimination",
+        "men have more power than women"
+      ],
+      "responses": [
+        "Gender inequality refers to unequal access to power and resources structured by gender norms and institutions."
+      ]
+    },
+
+    {
+      "intent": "Sex_vs_Gender",
+      "patterns": [
+        "sex vs gender",
+        "difference between sex and gender",
+        "biological sex vs gender",
+        "is gender biological",
+        "is gender social"
+      ],
+      "responses": [
+        "Sex refers to biological characteristics, while gender refers to socially constructed roles and identities."
+      ]
+    },
+
+    {
+      "intent": "Gender_Socialization",
+      "patterns": [
+        "gender socialization",
+        "learning gender roles",
+        "boys and girls taught differently",
+        "toxic masculinity",
+        "femininity norms",
+        "masculinity norms"
+      ],
+      "responses": [
+        "Gender socialization describes how individuals learn gender norms and expectations through society."
+      ]
+    },
+
+    {
+      "intent": "Racism_Overview",
+      "patterns": [
+        "racism",
+        "what is racism",
+        "define racism",
+        "racial inequality",
+        "racism in society",
+        "why does racism exist"
+      ],
+      "responses": [
+        "Racism refers to systems of inequality that produce and maintain racial hierarchies."
+      ]
+    },
+
+    {
+      "intent": "Systemic_Racism",
+      "patterns": [
+        "systemic racism",
+        "institutional racism",
+        "structural racism",
+        "is systemic racism real",
+        "racism in institutions",
+        "embedded racism"
+      ],
+      "responses": [
+        "Systemic racism refers to racial inequalities embedded within social institutions and structures."
+      ]
+    },
+
+    {
+      "intent": "White_Privilege",
+      "patterns": [
+        "white privilege",
+        "what is white privilege",
+        "advantages of being white",
+        "racial privilege",
+        "unearned advantages"
+      ],
+      "responses": [
+        "White privilege refers to unearned advantages experienced by white individuals within racialized societies."
+      ]
+    },
+
+    {
+      "intent": "Colorblind_Racism",
+      "patterns": [
+        "colorblind racism",
+        "not seeing race",
+        "race doesn't matter",
+        "treating everyone the same",
+        "ignoring race"
+      ],
+      "responses": [
+        "Colorblind racism denies racial inequality while allowing it to persist."
+      ]
+    },
+
+    {
+      "intent": "Class_Stratification",
+      "patterns": [
+        "rich and poor",
+        "wealth gap",
+        "income inequality",
+        "class divide",
+        "economic inequality",
+        "upper class lower class",
+        "social class differences"
+      ],
+      "responses": [
+        "Class stratification refers to the unequal distribution of wealth, power, and resources across social classes."
+      ]
+    },
+
+    {
+      "intent": "Poverty",
+      "patterns": [
+        "poverty",
+        "being poor",
+        "low income",
+        "can't afford",
+        "financial struggle",
+        "living in poverty",
+        "poor people"
+      ],
+      "responses": [
+        "Poverty is a structural condition that limits access to resources and life chances."
+      ]
+    },
+
+    {
+      "intent": "Meritocracy",
+      "patterns": [
+        "meritocracy",
+        "hard work leads to success",
+        "anyone can succeed",
+        "is poverty a choice",
+        "people are poor because they are lazy"
+      ],
+      "responses": [
+        "Meritocracy is the belief that success results from individual effort rather than structural advantage."
+      ]
+    },
+
+    {
+      "intent": "Social_Mobility",
+      "patterns": [
+        "social mobility",
+        "moving up in life",
+        "upward mobility",
+        "downward mobility",
+        "born poor stay poor",
+        "class mobility"
+      ],
+      "responses": [
+        "Social mobility refers to movement between social classes across generations or within a lifetime."
+      ]
+    },
+
+    {
+      "intent": "Crime_and_Justice",
+      "patterns": [
+        "crime",
+        "criminal justice",
+        "law enforcement",
+        "police",
+        "prison system",
+        "justice system"
+      ],
+      "responses": [
+        "This relates to how societies define, regulate, and punish deviant behavior."
+      ]
+    },
+
+    {
+      "intent": "Primary_Deviance",
+      "patterns": [
+        "one time offense",
+        "minor rule breaking",
+        "first time offense",
+        "initial deviance",
+        "small rule breaking"
+      ],
+      "responses": [
+        "Primary deviance refers to minor or initial rule-breaking that does not affect identity."
+      ]
+    },
+
+    {
+      "intent": "Secondary_Deviance",
+      "patterns": [
+        "after being labeled",
+        "accepting the deviant label",
+        "acting how society expects",
+        "criminal identity",
+        "labeled as deviant"
+      ],
+      "responses": [
+        "Secondary deviance occurs when a person adopts a deviant identity after labeling."
+      ]
+    },
+
+    {
+      "intent": "Stigma",
+      "patterns": [
+        "no one trusts this person",
+        "social rejection",
+        "treated differently",
+        "negative label",
+        "social exclusion"
+      ],
+      "responses": [
+        "Stigma refers to a negative social label that leads to exclusion or discrimination."
+      ]
+    },
+
+    {
+      "intent": "Master_Status",
+      "patterns": [
+        "only known for one thing",
+        "one label defines a person",
+        "criminal defines identity",
+        "addict label",
+        "single identity dominates"
+      ],
+      "responses": [
+        "A master status is a label that dominates all other aspects of identity."
+      ]
+    },
+
+    {
+      "intent": "Media_Representation",
+      "patterns": [
+        "media stereotypes",
+        "representation in media",
+        "media portrayal",
+        "how media represents groups",
+        "tv stereotypes"
+      ],
+      "responses": [
+        "Media representation shapes how social groups are perceived and treated."
+      ]
+    },
+
+    {
+      "intent": "Cancel_Culture",
+      "patterns": [
+        "cancel culture",
+        "public shaming",
+        "online shaming",
+        "social media backlash",
+        "being cancelled"
+      ],
+      "responses": [
+        "Cancel culture can be understood as a form of informal social control."
+      ]
+    },
+
+    {
+      "intent": "Social_Movements",
+      "patterns": [
+        "social movements",
+        "why protests work",
+        "how movements create change",
+        "activism",
+        "collective action"
+      ],
+      "responses": [
+        "Social movements create change by mobilizing collective action to challenge power structures."
+      ]
+    },
+
+    {
+  "intent": "Education_Overview",
+  "patterns": [
+    "education system",
+    "school system",
+    "how education works",
+    "role of education in society",
+    "why education matters"
+  ],
+  "responses": [
+    "Education is a social institution that transmits knowledge, skills, norms, and values while also reproducing social inequality."
+  ]
+},
+{
+  "intent": "Hidden_Curriculum",
+  "patterns": [
+    "hidden curriculum",
+    "what schools teach beyond academics",
+    "unwritten rules in school",
+    "behavior expectations in school",
+    "school norms"
+  ],
+  "responses": [
+    "The hidden curriculum refers to the informal lessons about norms, obedience, and behavior taught through schooling."
+  ]
+},
+{
+  "intent": "Tracking_and_Streaming",
+  "patterns": [
+    "tracking in schools",
+    "streaming students",
+    "advanced vs basic classes",
+    "gifted programs",
+    "academic tracking"
+  ],
+  "responses": [
+    "Tracking refers to separating students into different educational paths, often reinforcing social inequality."
+  ]
+},
+{
+  "intent": "Achievement_Gap",
+  "patterns": [
+    "achievement gap",
+    "test score differences",
+    "why some students do better",
+    "education inequality",
+    "school performance gap"
+  ],
+  "responses": [
+    "The achievement gap refers to persistent disparities in educational outcomes between social groups."
+  ]
+},
+{
+  "intent": "Cultural_Capital",
+  "patterns": [
+    "cultural capital",
+    "middle class students succeed",
+    "why rich kids do better in school",
+    "parent involvement in school",
+    "language and school success"
+  ],
+  "responses": [
+    "Cultural capital refers to non-economic resources, such as language and norms, that advantage some students in education."
+  ]
+},
+{
+  "intent": "School_to_Prison_Pipeline",
+  "patterns": [
+    "school to prison pipeline",
+    "zero tolerance policies",
+    "suspensions and policing",
+    "criminalizing students",
+    "discipline in schools"
+  ],
+  "responses": [
+    "The school-to-prison pipeline describes how punitive school policies increase contact with the criminal justice system."
+  ]
+},
+{
+  "intent": "Health_Overview",
+  "patterns": [
+    "healthcare system",
+    "health in society",
+    "access to healthcare",
+    "health inequality",
+    "medical system"
+  ],
+  "responses": [
+    "Health is socially shaped by access to care, economic resources, and structural inequalities."
+  ]
+},
+{
+  "intent": "Health_Inequality",
+  "patterns": [
+    "health inequality",
+    "who gets sick more",
+    "unequal healthcare",
+    "health disparities",
+    "access to doctors"
+  ],
+  "responses": [
+    "Health inequality refers to systematic differences in health outcomes between social groups."
+  ]
+},
+{
+  "intent": "Medicalization",
+  "patterns": [
+    "medicalization",
+    "turning behavior into illness",
+    "mental health diagnoses",
+    "overdiagnosis",
+    "medicine controls behavior"
+  ],
+  "responses": [
+    "Medicalization occurs when non-medical problems are defined and treated as medical issues."
+  ]
+},
+{
+  "intent": "Mental_Health_Stigma",
+  "patterns": [
+    "mental health stigma",
+    "people avoid mental illness",
+    "mental illness discrimination",
+    "stigma around mental health",
+    "mental health labels"
+  ],
+  "responses": [
+    "Mental health stigma involves negative labeling and discrimination toward people with mental health conditions."
+  ]
+},
+{
+  "intent": "Disability_Theory",
+  "patterns": [
+    "disability theory",
+    "social model of disability",
+    "disability stigma",
+    "accessibility issues",
+    "disabled people excluded"
+  ],
+  "responses": [
+    "Disability theory emphasizes how social barriers, rather than impairments, produce disability."
+  ]
+},
+{
+  "intent": "Work_and_Labor",
+  "patterns": [
+    "work and labor",
+    "jobs and inequality",
+    "labor market",
+    "employment system",
+    "workplace dynamics"
+  ],
+  "responses": [
+    "Work and labor are shaped by power relations between employers and workers within economic systems."
+  ]
+},
+{
+  "intent": "Exploitation",
+  "patterns": [
+    "worker exploitation",
+    "low wages",
+    "overworked employees",
+    "unfair labor",
+    "wage theft"
+  ],
+  "responses": [
+    "Exploitation occurs when workers receive less value than they produce under unequal power relations."
+  ]
+},
+{
+  "intent": "Precarious_Work",
+  "patterns": [
+    "precarious work",
+    "gig economy",
+    "unstable jobs",
+    "contract work",
+    "job insecurity"
+  ],
+  "responses": [
+    "Precarious work refers to insecure, unstable employment with limited protections."
+  ]
+},
+{
+  "intent": "Alienation",
+  "patterns": [
+    "alienation at work",
+    "feeling disconnected from job",
+    "meaningless work",
+    "burnout",
+    "working without purpose"
+  ],
+  "responses": [
+    "Alienation describes the separation of workers from the products, process, and meaning of their labor."
+  ]
+},
+{
+  "intent": "Unions_and_Collective_Action",
+  "patterns": [
+    "labor unions",
+    "worker organizing",
+    "strikes",
+    "collective bargaining",
+    "unionization"
+  ],
+  "responses": [
+    "Labor unions represent collective efforts by workers to challenge employer power and improve conditions."
+  ]
+},
+{
+  "intent": "Globalization_Overview",
+  "patterns": [
+    "globalization",
+    "global economy",
+    "international trade",
+    "global society",
+    "world economy"
+  ],
+  "responses": [
+    "Globalization refers to the increasing interconnectedness of economies, cultures, and societies worldwide."
+  ]
+},
+{
+  "intent": "Global_Inequality",
+  "patterns": [
+    "global inequality",
+    "rich countries poor countries",
+    "north south divide",
+    "unequal development",
+    "third world poverty"
+  ],
+  "responses": [
+    "Global inequality refers to disparities in wealth and power between countries and regions."
+  ]
+},
+{
+  "intent": "Neocolonialism",
+  "patterns": [
+    "neocolonialism",
+    "economic imperialism",
+    "foreign control of poor countries",
+    "corporations exploiting countries",
+    "modern colonialism"
+  ],
+  "responses": [
+    "Neocolonialism describes continued economic control of former colonies through global markets and institutions."
+  ]
+},
+{
+  "intent": "Cultural_Imperialism",
+  "patterns": [
+    "cultural imperialism",
+    "western culture dominating",
+    "americanization",
+    "global media influence",
+    "loss of local culture"
+  ],
+  "responses": [
+    "Cultural imperialism occurs when dominant cultures spread globally, marginalizing local cultures."
+  ]
+},
+{
+  "intent": "Consumerism",
+  "patterns": [
+    "consumerism",
+    "overconsumption",
+    "buying defines identity",
+    "capitalist consumption",
+    "shopping culture"
+  ],
+  "responses": [
+    "Consumerism emphasizes consumption as a central source of identity and social value."
+  ]
+},
+{
+  "intent": "Surveillance_Society",
+  "patterns": [
+    "surveillance society",
+    "being watched",
+    "data tracking",
+    "privacy loss",
+    "digital surveillance"
+  ],
+  "responses": [
+    "A surveillance society involves constant monitoring as a form of social control."
+  ]
+},
+{
+  "intent": "Ideology",
+  "patterns": [
+    "ideology",
+    "belief systems",
+    "false consciousness",
+    "dominant ideas",
+    "why people accept inequality"
+  ],
+  "responses": [
+    "Ideology refers to belief systems that legitimize existing social arrangements and power relations."
+  ]
+},
+{
+  "intent": "Authority_vs_Power",
+  "patterns": [
+    "authority vs power",
+    "legitimate power",
+    "why people obey",
+    "power structures",
+    "state authority"
+  ],
+  "responses": [
+    "Authority refers to legitimate power accepted by society, while power involves the ability to impose will."
+  ]
+},
+
+{
+  "intent": "Religion_Overview",
+  "patterns": [
+    "religion",
+    "role of religion in society",
+    "why religion exists",
+    "religious beliefs",
+    "organized religion",
+    "faith and society"
+  ],
+  "responses": [
+    "Religion is a social institution that provides meaning, moral guidance, and social cohesion."
+  ]
+},
+{
+  "intent": "Religion_and_Social_Control",
+  "patterns": [
+    "religion controls behavior",
+    "religious rules",
+    "moral control through religion",
+    "religion and obedience",
+    "religious authority"
+  ],
+  "responses": [
+    "Religion can function as a form of social control by reinforcing moral norms and obedience."
+  ]
+},
+{
+  "intent": "Secularization",
+  "patterns": [
+    "secularization",
+    "decline of religion",
+    "less religious society",
+    "religion losing influence",
+    "modern society religion"
+  ],
+  "responses": [
+    "Secularization refers to the declining influence of religion in modern societies."
+  ]
+},
+{
+  "intent": "Fundamentalism",
+  "patterns": [
+    "religious fundamentalism",
+    "extreme religion",
+    "strict religious beliefs",
+    "religious extremism",
+    "literal interpretation of religion"
+  ],
+  "responses": [
+    "Fundamentalism involves strict adherence to religious doctrines, often resisting social change."
+  ]
+},
+{
+  "intent": "Family_Overview",
+  "patterns": [
+    "family",
+    "family structure",
+    "role of family",
+    "why family matters",
+    "family in society"
+  ],
+  "responses": [
+    "The family is a social institution responsible for socialization, care, and emotional support."
+  ]
+},
+{
+  "intent": "Nuclear_Family",
+  "patterns": [
+    "nuclear family",
+    "traditional family",
+    "two parent household",
+    "mother father children",
+    "traditional family model"
+  ],
+  "responses": [
+    "The nuclear family consists of two parents and children and has been treated as the dominant family model."
+  ]
+},
+{
+  "intent": "Family_Diversity",
+  "patterns": [
+    "different family types",
+    "single parent families",
+    "same sex parents",
+    "blended families",
+    "non traditional families"
+  ],
+  "responses": [
+    "Family diversity recognizes multiple family forms beyond the traditional nuclear model."
+  ]
+},
+{
+  "intent": "Gender_Roles_in_Family",
+  "patterns": [
+    "gender roles in family",
+    "women do housework",
+    "men breadwinner",
+    "division of labor at home",
+    "household inequality"
+  ],
+  "responses": [
+    "Gender roles in families often reflect broader patterns of inequality and patriarchy."
+  ]
+},
+{
+  "intent": "Domestic_Labor",
+  "patterns": [
+    "domestic labor",
+    "housework inequality",
+    "unpaid labor",
+    "care work",
+    "emotional labor"
+  ],
+  "responses": [
+    "Domestic labor refers to unpaid work within households, often disproportionately performed by women."
+  ]
+},
+{
+  "intent": "Media_Overview",
+  "patterns": [
+    "media",
+    "mass media",
+    "role of media",
+    "media influence society",
+    "news and media"
+  ],
+  "responses": [
+    "Media is a powerful institution that shapes perceptions, norms, and social reality."
+  ]
+},
+{
+  "intent": "Media_and_Power",
+  "patterns": [
+    "media power",
+    "who controls media",
+    "media ownership",
+    "corporate media",
+    "media and ideology"
+  ],
+  "responses": [
+    "Media power refers to how ownership and control influence dominant narratives and public opinion."
+  ]
+},
+{
+  "intent": "Media_Stereotyping",
+  "patterns": [
+    "media stereotypes",
+    "stereotypes in tv",
+    "representation in movies",
+    "media bias",
+    "negative portrayals"
+  ],
+  "responses": [
+    "Media stereotyping simplifies and reinforces social inequalities through repeated representations."
+  ]
+},
+{
+  "intent": "Moral_Panics",
+  "patterns": [
+    "moral panic",
+    "media exaggeration",
+    "panic over youth",
+    "fear driven media",
+    "media scares"
+  ],
+  "responses": [
+    "Moral panics occur when media exaggerates social threats, leading to public fear and control."
+  ]
+},
+{
+  "intent": "Social_Media_and_Identity",
+  "patterns": [
+    "social media identity",
+    "online identity",
+    "instagram identity",
+    "curated self",
+    "online persona"
+  ],
+  "responses": [
+    "Social media shapes identity through performance, visibility, and social validation."
+  ]
+},
+{
+  "intent": "Postmodernism",
+  "patterns": [
+    "postmodernism",
+    "postmodern theory",
+    "no absolute truth",
+    "fragmented identity",
+    "multiple realities"
+  ],
+  "responses": [
+    "Postmodernism challenges universal truths, emphasizing fragmented identities and competing narratives."
+  ]
+},
+{
+  "intent": "Postmodern_Identity",
+  "patterns": [
+    "fluid identity",
+    "identity is flexible",
+    "changing identity",
+    "multiple identities",
+    "identity is constructed"
+  ],
+  "responses": [
+    "Postmodern identity views the self as fluid, shifting, and socially constructed."
+  ]
+},
+{
+  "intent": "Identity_Overview",
+  "patterns": [
+    "identity",
+    "self identity",
+    "who am i",
+    "sense of self",
+    "identity formation"
+  ],
+  "responses": [
+    "Identity refers to how individuals understand themselves within social contexts."
+  ]
+},
+{
+  "intent": "Social_Identity",
+  "patterns": [
+    "social identity",
+    "group identity",
+    "belonging to groups",
+    "identity and groups",
+    "collective identity"
+  ],
+  "responses": [
+    "Social identity is shaped by group membership, including race, gender, class, and nationality."
+  ]
+},
+{
+  "intent": "Identity_and_Power",
+  "patterns": [
+    "identity and power",
+    "who gets to define identity",
+    "imposed identities",
+    "identity oppression",
+    "identity politics"
+  ],
+  "responses": [
+    "Identity is shaped by power relations that determine which identities are valued or marginalized."
+  ]
+},
+{
+  "intent": "Migration_Overview",
+  "patterns": [
+    "migration",
+    "immigration",
+    "why people migrate",
+    "movement of people",
+    "global migration"
+  ],
+  "responses": [
+    "Migration involves the movement of people across borders for economic, political, or social reasons."
+  ]
+},
+{
+  "intent": "Push_and_Pull_Factors",
+  "patterns": [
+    "push factors",
+    "pull factors",
+    "why people leave countries",
+    "why people move",
+    "migration reasons"
+  ],
+  "responses": [
+    "Push and pull factors explain migration through pressures that drive people out and attractions that draw them in."
+  ]
+},
+{
+  "intent": "Refugees_and_Asylum",
+  "patterns": [
+    "refugees",
+    "asylum seekers",
+    "forced migration",
+    "war refugees",
+    "political asylum"
+  ],
+  "responses": [
+    "Refugees are individuals forced to flee due to conflict, persecution, or disaster."
+  ]
+},
+{
+  "intent": "Xenophobia",
+  "patterns": [
+    "xenophobia",
+    "fear of immigrants",
+    "anti immigrant sentiment",
+    "immigrants blamed",
+    "hostility toward migrants"
+  ],
+  "responses": [
+    "Xenophobia involves fear or hostility toward immigrants, often rooted in economic and cultural anxiety."
+  ]
+},
+{
+  "intent": "Assimilation_vs_Multiculturalism",
+  "patterns": [
+    "assimilation",
+    "multiculturalism",
+    "immigrants adapting",
+    "cultural integration",
+    "melting pot vs mosaic"
+  ],
+  "responses": [
+    "Assimilation emphasizes cultural conformity, while multiculturalism supports cultural diversity."
+  ]
+}
+  ]
+}
